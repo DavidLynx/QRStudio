@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background: #f7f8fb;
+  color: #0f172a;
+  --app-bg: #f7f8fb;
+  --panel-border: rgba(15, 23, 42, 0.08);
+  --panel-glass: rgba(255, 255, 255, 0.86);
+  --focus-ring: rgba(37, 99, 235, 0.28);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 8% 0%, rgba(37, 99, 235, 0.12), transparent 32rem),
+    radial-gradient(circle at 88% 4%, rgba(124, 58, 237, 0.1), transparent 28rem),
+    radial-gradient(circle at 50% 44%, rgba(8, 145, 178, 0.08), transparent 30rem),
+    linear-gradient(180deg, #f8fafc 0%, #f3f6fb 42%, #eef2f7 100%);
+  color: #0f172a;
+  font-family: Arial, Helvetica, "Segoe UI", system-ui, sans-serif;
+}
+
+body::before {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  content: "";
+  background-image:
+    linear-gradient(rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, black, transparent 72%);
+}
+
+::selection {
+  color: #ffffff;
+  background: #2563eb;
+}
+
+:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 3px;
+}

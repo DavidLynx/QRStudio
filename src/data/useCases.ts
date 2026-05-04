@@ -1,0 +1,26 @@
+export const useCases = {
+  es: [
+    "Portafolios",
+    "Menús",
+    "Tarjetas de presentación",
+    "Catálogos",
+    "Formularios",
+    "WhatsApp Business",
+    "Redes sociales",
+    "Eventos",
+    "Material impreso",
+    "Packaging",
+  ],
+  en: [
+    "Portfolios",
+    "Menus",
+    "Business cards",
+    "Catalogs",
+    "Forms",
+    "WhatsApp Business",
+    "Social media",
+    "Events",
+    "Printed material",
+    "Packaging",
+  ],
+} as const;
