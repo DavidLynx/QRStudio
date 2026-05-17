@@ -1,25 +1,27 @@
-import { BenefitsSection } from "./BenefitsSection";
+import { CompactFAQ } from "./CompactFAQ";
+import { DavidLinksSection } from "./DavidLinksSection";
 import { DifferentiationSection } from "./DifferentiationSection";
-import { FAQSection } from "./FAQSection";
-import { FutureSection } from "./FutureSection";
-import { HeroSection } from "./HeroSection";
-import { HowItWorksSection } from "./HowItWorksSection";
+import { FeatureGrid } from "./FeatureGrid";
+import { HowItWorksPreview } from "./HowItWorksPreview";
+import { LandingCTA } from "./LandingCTA";
+import { MainHero } from "./MainHero";
 import { PortfolioNoteSection } from "./PortfolioNoteSection";
 import { StaticQRSection } from "./StaticQRSection";
-import { UseCasesSection } from "./UseCasesSection";
+import { UseCasesPreview } from "./UseCasesPreview";
 
 export function LandingContent() {
   return (
-    <div className="mx-auto w-full max-w-7xl px-4 sm:px-6">
-      <HeroSection />
-      <BenefitsSection />
-      <HowItWorksSection />
+    <>
+      <MainHero />
+      <FeatureGrid />
+      <HowItWorksPreview />
       <StaticQRSection />
-      <UseCasesSection />
+      <UseCasesPreview />
       <DifferentiationSection />
-      <FutureSection />
-      <FAQSection />
+      <CompactFAQ />
+      <DavidLinksSection />
       <PortfolioNoteSection />
-    </div>
+      <LandingCTA />
+    </>
   );
 }

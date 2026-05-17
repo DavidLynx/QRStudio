@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "QR Studio — Generador QR estático gratis",
   description:
-    "Cree códigos QR estáticos reales, personalizados y descargables. 100% gratis, sin redirecciones ocultas, sin tracking, sin estadísticas y sin enlaces intermedios.",
+    "Cree códigos QR estáticos reales, personalizados y descargables. Sin tracking, sin redirecciones ocultas y sin enlaces intermedios.",
   keywords: [
     "generador QR gratis",
     "código QR estático",
@@ -20,13 +20,18 @@ export const metadata: Metadata = {
     "free QR code generator",
     "custom QR code",
     "QR Studio",
-    "David Links",
+    "DavidLynx",
   ],
-  authors: [{ name: "David Links" }],
-  creator: "David Links",
-  publisher: "David Links",
+  authors: [{ name: "DavidLynx" }],
+  creator: "DavidLynx",
+  publisher: "DavidLynx",
   alternates: {
     canonical: "/",
+  },
+  icons: {
+    icon: "/icons/favicon.ico",
+    shortcut: "/icons/favicon.ico",
+    apple: "/icons/apple-touch-icon.png",
   },
   openGraph: {
     title: "QR Studio — Generador QR estático gratis",

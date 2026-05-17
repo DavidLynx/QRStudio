@@ -8,7 +8,7 @@ const jsonLd = {
     "Generador de códigos QR estáticos reales, personalizados y descargables. Gratis, sin redirecciones ocultas y sin tracking.",
   creator: {
     "@type": "Person",
-    name: "David Links",
+    name: "DavidLynx",
   },
   offers: {
     "@type": "Offer",

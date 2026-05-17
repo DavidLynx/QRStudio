@@ -20,7 +20,11 @@ import { createId } from "@/lib/utils/id";
 import type { QRCreationRecord } from "@/types/history";
 import type { QRConfig } from "@/types/qr";
 
-export function QRWorkspace() {
+type QRWorkspaceProps = {
+  showIntro?: boolean;
+};
+
+export function QRWorkspace({ showIntro = true }: QRWorkspaceProps) {
   const { t } = useLanguage();
   const {
     canDownload,
@@ -154,17 +158,19 @@ export function QRWorkspace() {
     <>
       <section className="mx-auto grid w-full max-w-7xl gap-5 px-4 py-8 sm:px-6 sm:py-10 lg:grid-cols-[minmax(0,0.95fr)_minmax(340px,0.75fr)] lg:gap-6">
         <Card className="space-y-6 p-5 sm:p-6">
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">
-              {t.qr.eyebrow}
-            </p>
-            <h1 className="mt-3 max-w-3xl text-4xl font-semibold tracking-tight text-ink sm:text-5xl">
-              {t.qr.headline}
-            </h1>
-            <p className="mt-4 max-w-2xl text-base leading-7 text-slate-600">
-              {t.qr.intro}
-            </p>
-          </div>
+          {showIntro ? (
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">
+                {t.qr.eyebrow}
+              </p>
+              <h1 className="mt-3 max-w-3xl text-4xl font-semibold tracking-tight text-ink sm:text-5xl">
+                {t.qr.headline}
+              </h1>
+              <p className="mt-4 max-w-2xl text-base leading-7 text-slate-600">
+                {t.qr.intro}
+              </p>
+            </div>
+          ) : null}
           <Tabs items={[...t.qr.styleTabs]} />
           <div className="space-y-3">
             <QRControls config={config} onChange={updateConfig} />
@@ -194,7 +200,7 @@ export function QRWorkspace() {
               <div className="flex items-center justify-between gap-3">
                 <p className="font-semibold text-ink">{t.qr.anonymousLimitTitle}</p>
                 <p className="text-xs font-medium text-slate-500">
-                  {remaining}/{limit} left
+                  {remaining}/{limit} {t.qr.remainingShort}
                 </p>
               </div>
               <p className="mt-2 text-xs leading-5 text-slate-500">

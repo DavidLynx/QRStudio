@@ -1,6 +1,11 @@
 # QR Studio
 
-QR Studio is a portfolio web app for creating real static QR codes. It focuses on transparency: no hidden redirects, no tracking, no analytics and no intermediate links.
+QR Studio is a portfolio web app by DavidLynx for creating real static QR codes. It focuses on transparency: no hidden redirects, no tracking, no analytics and no intermediate links.
+
+## Routes
+
+- `/` - Premium product landing page.
+- `/generator` - Functional static QR generator.
 
 ## Features
 
@@ -24,6 +29,18 @@ QR Studio is a portfolio web app for creating real static QR codes. It focuses o
 ## Product Boundaries
 
 QR Studio does not create dynamic QR codes, redirect slugs, scan analytics, payments, ads or cloud synchronization in this portfolio version. Saved creations live only in the current browser.
+
+## Brand Assets
+
+Brand SVGs live in `public/brand`:
+
+- `qr-studio-full.svg`
+- `qr-studio-wordmark.svg`
+- `qr-studio-mark.svg`
+
+## Portfolio Links
+
+Project cards for the DavidLynx portfolio section are editable in `src/data/davidLinksProjects.ts`.
 
 ## Deployment Note
 
